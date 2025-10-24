@@ -5,3 +5,7 @@ body {
 i {
     background-color: yellow;
 }
+
+a {
+    display: block;
+}
